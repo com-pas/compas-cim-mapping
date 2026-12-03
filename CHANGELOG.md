@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.12.4](https://github.com/com-pas/compas-cim-mapping/compare/v0.12.3...v0.12.4) (2026-12-03)
+
+
+### Build System
+
+* **deps-dev:** Bump org.apache.maven.plugins:maven-jar-plugin ([#614](https://github.com/com-pas/compas-cim-mapping/issues/614)) ([9419281](https://github.com/com-pas/compas-cim-mapping/commit/9419281527bbdacb3dd9cb05e56d1f343232d229))
+* **deps:** Bump actions/checkout from 7.0.0 to 7.0.1 ([#611](https://github.com/com-pas/compas-cim-mapping/issues/611)) ([4fb6145](https://github.com/com-pas/compas-cim-mapping/commit/4fb614581434d68f6fb5e36616cc3d3fe12e5902))
+* **deps:** Bump actions/setup-java from 5.4.0 to 5.7.0 ([#618](https://github.com/com-pas/compas-cim-mapping/issues/618)) ([ec02348](https://github.com/com-pas/compas-cim-mapping/commit/ec02348d0f446d6a27500fb45a5300b8cf5cf071))
+* **deps:** Bump actions/setup-java from 5.7.0 to 6.0.0 ([f208cf9](https://github.com/com-pas/compas-cim-mapping/commit/f208cf93bf1f8551d8bbc2972f00234301518496))
+* **deps:** Bump actions/setup-java from 5.7.0 to 6.0.0 ([20424f7](https://github.com/com-pas/compas-cim-mapping/commit/20424f726d8e71c8b64269c6e87acabe1f15b8e2))
+* **deps:** Bump actions/setup-java from 6.0.0 to 6.0.1 ([18577c4](https://github.com/com-pas/compas-cim-mapping/commit/18577c4089b5da1e077f66f6240f698f7d4713f7))
+* **deps:** Bump actions/setup-java from 6.0.0 to 6.0.1 ([e682814](https://github.com/com-pas/compas-cim-mapping/commit/e682814f3ddfaa36ead0e0eb9a682d90141f9c98))
+* **deps:** Bump actions/setup-java from 6.0.1 to 6.1.0 ([762e2cc](https://github.com/com-pas/compas-cim-mapping/commit/762e2cc5e756f407051f6c967648b8a1a5566c8f))
+* **deps:** Bump actions/setup-java from 6.0.1 to 6.1.0 ([bd91dfa](https://github.com/com-pas/compas-cim-mapping/commit/bd91dfac2822ea4b28a62648bb41c2707c607812))
+* **deps:** Bump actions/setup-java from 6.1.0 to 6.2.0 ([766593a](https://github.com/com-pas/compas-cim-mapping/commit/766593afd8c7f50965082c0384125c261684f83e))
+* **deps:** Bump actions/setup-java from 6.1.0 to 6.2.0 ([f1ed61a](https://github.com/com-pas/compas-cim-mapping/commit/f1ed61a5d4e87a41adaaabed101e7733a58033d1))
+* **deps:** Bump actions/setup-java from 6.2.0 to 6.3.0 ([57090e1](https://github.com/com-pas/compas-cim-mapping/commit/57090e1a75255e95dc596c33b5a1e0ec1ec72889))
+* **deps:** Bump actions/setup-java from 6.2.0 to 6.3.0 ([975e3ad](https://github.com/com-pas/compas-cim-mapping/commit/975e3adeb0c86ddf7f882283d4a6b5bc38245427))
+* **deps:** Bump actions/upload-artifact from 7.0.1 to 7.0.2 ([dc36020](https://github.com/com-pas/compas-cim-mapping/commit/dc36020029560fa524b88380992982815253b766))
+* **deps:** Bump actions/upload-artifact from 7.0.1 to 7.0.2 ([16e330b](https://github.com/com-pas/compas-cim-mapping/commit/16e330bf0254d678618af130767edda340663978))
+* **deps:** Bump dawidd6/action-download-artifact from 21 to 24 ([6fd2dd2](https://github.com/com-pas/compas-cim-mapping/commit/6fd2dd2a8c0782c62c2537a75589b10eaa246e77))
+* **deps:** Bump dawidd6/action-download-artifact from 21 to 24 ([ea5e136](https://github.com/com-pas/compas-cim-mapping/commit/ea5e136c9a5bd7af593a3de0a915587688690c76))
+* **deps:** Bump dawidd6/action-download-artifact from 24 to 27 ([0814a53](https://github.com/com-pas/compas-cim-mapping/commit/0814a5376965d30bcdff41414b94e334341c1366))
+* **deps:** Bump dawidd6/action-download-artifact from 24 to 27 ([15a986d](https://github.com/com-pas/compas-cim-mapping/commit/15a986d629590286096df04138b90c49eb52fd84))
+* **deps:** Bump dawidd6/action-download-artifact from 27 to 28 ([1edc04c](https://github.com/com-pas/compas-cim-mapping/commit/1edc04c579024574229e468f6f66c98e77c1056b))
+* **deps:** Bump dawidd6/action-download-artifact from 27 to 28 ([175b583](https://github.com/com-pas/compas-cim-mapping/commit/175b583345287ea1aef93d926c143ac73ae1293a))
+* **deps:** Bump docker/login-action from 4.2.0 to 4.6.0 ([#617](https://github.com/com-pas/compas-cim-mapping/issues/617)) ([1ea5925](https://github.com/com-pas/compas-cim-mapping/commit/1ea5925965ce6d98df7f0fb8f215da23ca6a5609))
+* **deps:** Bump docker/login-action from 4.6.0 to 4.8.0 ([ad94313](https://github.com/com-pas/compas-cim-mapping/commit/ad94313d4fa531c5bd2b8d11358572642921d3c3))
+* **deps:** Bump docker/login-action from 4.6.0 to 4.8.0 ([0de7f75](https://github.com/com-pas/compas-cim-mapping/commit/0de7f754a4bbe68f3371d342ebd153ac7ddccb0d))
+* **deps:** Bump docker/setup-buildx-action from 4.1.0 to 4.2.0 ([#602](https://github.com/com-pas/compas-cim-mapping/issues/602)) ([fd866f3](https://github.com/com-pas/compas-cim-mapping/commit/fd866f3ac4b455159c53055049768fd910aa1ff3))
+* **deps:** Bump docker/setup-buildx-action from 4.2.0 to 4.3.0 ([8886dab](https://github.com/com-pas/compas-cim-mapping/commit/8886dabe85fc8bcc39d53e6918d6ec3f74a18bec))
+* **deps:** Bump docker/setup-buildx-action from 4.2.0 to 4.3.0 ([dde4228](https://github.com/com-pas/compas-cim-mapping/commit/dde4228d3d9d237eaecac0cd72be5646156f2fe7))
+* **deps:** Bump docker/setup-buildx-action from 4.3.0 to 4.4.1 ([596ead9](https://github.com/com-pas/compas-cim-mapping/commit/596ead98a46be4d9f428e04a77df0cecef79afa6))
+* **deps:** Bump docker/setup-buildx-action from 4.3.0 to 4.4.1 ([a6eba41](https://github.com/com-pas/compas-cim-mapping/commit/a6eba41268ad44ea2baba7cd7ca9d9fa4db62088))
+* **deps:** Bump log4j2.version from 2.26.0 to 2.26.1 ([#604](https://github.com/com-pas/compas-cim-mapping/issues/604)) ([7082cb5](https://github.com/com-pas/compas-cim-mapping/commit/7082cb5715031fafa1af508bc4ccb2bc62e850df))
+* **deps:** Bump s4u/maven-settings-action from 4.0.0 to 4.1.0 ([4f2bbd7](https://github.com/com-pas/compas-cim-mapping/commit/4f2bbd7fdd55753fcd502e637f1bb9c12bf6e3b4))
+* **deps:** Bump s4u/maven-settings-action from 4.0.0 to 4.1.0 ([3f84c88](https://github.com/com-pas/compas-cim-mapping/commit/3f84c880de282d5584e76bf21fc480ed8c59fed7))
+* **deps:** Bump sigstore/cosign-installer from 4.1.2 to 4.1.4 ([79a84f6](https://github.com/com-pas/compas-cim-mapping/commit/79a84f6175a70fa7e2f0ea30cc9bb5d329140a19))
+* **deps:** Bump sigstore/cosign-installer from 4.1.2 to 4.1.4 ([4737514](https://github.com/com-pas/compas-cim-mapping/commit/47375145a1bf1a6f609e4285601ccd733d62632b))
+
 ## [0.12.3](https://github.com/com-pas/compas-cim-mapping/compare/v0.12.2...v0.12.3) (2026-06-29)
 
 
